@@ -42,7 +42,7 @@ details{margin:6px 0}details table{min-width:0;width:auto;margin-top:6px}details
 <div class="tabs"><button id="tabm" class="tab on">成員總覽</button><button id="tabh" class="tab">歷屆 KvK</button><button id="tabb" class="tab">黑名單王國</button><button id="tabe" class="tab">埃及之戰</button><button id="tabg" class="tab">最強執政官 MGE</button><button id="taba" class="tab">資料分析</button></div>
 <div id="pm">
 <div class="bar"><input id="q" placeholder="搜尋 ID 或名字"><span id="cnt"></span>
-<span id="svwrap" hidden="">賽季 <select id="sv"></select></span> 檢視 <select id="vw"></select> <span id="cntwrap" hidden="">MGE／埃及次數 <select id="cntsel"><option value="season">當前賽季</option><option value="all">累積</option></select></span> <span id="modewrap" class="seg"><select id="sS" title="單賽季（點選後可換賽季）" data-sig="K28|K28,K27|K27,K26|K26,K25|K25,K24|K24,K23|K23" class="on"><option value="K28">K28</option><option value="K27">K27</option><option value="K26">K26</option><option value="K25">K25</option><option value="K24">K24</option><option value="K23">K23</option></select><select id="sP" title="兩賽季（點選後可換組別）" data-sig="23|23+24,25|25+26,27|27+28,29|29+30" class=""><option value="23">23+24</option><option value="25">25+26</option><option value="27">27+28</option><option value="29">29+30</option></select></span> <span id="pairwrap" hidden="">兩季組別 <select id="pairsel"><option value="23">K23+24</option><option value="25">K25+26</option><option value="27">K27+28</option><option value="29">K29+30</option></select></span>
+<span id="svwrap" hidden="">賽季 <select id="sv"></select></span> 檢視 <select id="vw"></select> <span id="cntwrap" hidden="">MGE／埃及次數 <select id="cntsel"><option value="season">當前賽季</option><option value="all">累積</option></select></span> <span id="modewrap" class="seg"><select id="sS" title="單賽季（點選後可換賽季）" data-sig="K28|K28,K27|K27,K26|K26,K25|K25,K24|K24,K23|K23"><option value="K28">K28</option><option value="K27">K27</option><option value="K26">K26</option><option value="K25">K25</option><option value="K24">K24</option><option value="K23">K23</option></select><select id="sP" title="兩賽季（點選後可換組別）" data-sig="23|23+24,25|25+26,27|27+28,29|29+30" class="on"><option value="23">23+24</option><option value="25">25+26</option><option value="27">27+28</option><option value="29">29+30</option></select></span> <span id="pairwrap" hidden="">兩季組別 <select id="pairsel"></select></span>
 <button id="add" class="pri ed" hidden="">＋ 新增成員</button>
 <button id="tset" class="ed" hidden="">⚙ 目標設定</button>
 <button id="sman" class="ed" hidden="">賽季管理</button>
@@ -55,7 +55,7 @@ details{margin:6px 0}details table{min-width:0;width:auto;margin-top:6px}details
 <span id="st"></span></div>
 <div id="tinfo" class="sm" style="margin-bottom:6px"></div><div id="vhint" class="sm" style="margin-bottom:10px"></div>
 <div id="kc" hidden=""></div>
-<div class="wrap" id="mainwrap"><table class="ov"><thead><tr id="th0"><th colspan="6" class="g0">基本資料</th><th colspan="2" class="g0">戰力／擊殺積分</th><th colspan="9" class="g0">第27季 KvK（單賽季）</th><th colspan="1" class="g0"></th></tr><tr id="th"></tr></thead><tbody id="tb"></tbody></table></div>
+<div class="wrap" id="mainwrap"><table class="ov"><thead><tr id="th0"><th colspan="6" class="g0">基本資料</th><th colspan="2" class="g0">戰力／擊殺積分</th><th colspan="10" class="g0">第27季 KvK ＋ 第28季 KvK（每兩季一組）</th><th colspan="1" class="g0"></th></tr><tr id="th"></tr></thead><tbody id="tb"></tbody></table></div>
 </div>
 <div id="ph" hidden=""><div class="bar"><b>1363 王國歷屆 KvK 劇本時間軸</b><span id="hcnt" class="sm"></span><button id="hadd" class="pri ed" hidden="">＋ 新增賽季紀錄</button></div>
 <div class="wrap"><table style="min-width:520px"><thead><tr id="hth"></tr></thead><tbody id="htb"></tbody></table></div></div>
@@ -77,8 +77,8 @@ details{margin:6px 0}details table{min-width:0;width:auto;margin-top:6px}details
 <div id="asum" class="sm" style="margin-bottom:6px"></div><div id="atop"></div>
 <div class="wrap" style="max-height:520px;overflow:auto"><table style="min-width:760px"><thead><tr id="ath"></tr></thead><tbody id="atb"></tbody></table></div>
 <h3 class="ah">欄位統計</h3>
-<div class="bar">快照 <select id="aS"><option value="2026-11-26">2026-11-26</option><option value="2026-12-06">2026-12-06</option></select><span class="sm">每個欄位的人數、合計、平均、中位數、最高者，並與上方「起」日期比較合計</span></div>
-<div class="wrap" style="max-height:420px;overflow:auto"><table style="min-width:640px"><thead><tr id="xth"><th style="cursor: default;">欄位</th><th style="cursor: default;">人數</th><th style="cursor: default;">合計</th><th style="cursor: default;">平均</th><th style="cursor: default;">中位數</th><th style="cursor: default;">最高</th><th style="cursor: default;">最高者</th><th style="cursor: default;">合計變化（vs 起）</th></tr></thead><tbody id="xtb"><tr><td>戰力</td><td class="n">157</td><td class="n">6,881,016,664</td><td class="n">43,828,131.62</td><td class="n">28,467,148</td><td class="n">147,037,260</td><td>ᴰᴸ遇見</td><td>+70,871,215（156 人）</td></tr></tbody></table></div>
+<div class="bar">快照 <select id="aS"></select><span class="sm">每個欄位的人數、合計、平均、中位數、最高者，並與上方「起」日期比較合計</span></div>
+<div class="wrap" style="max-height:420px;overflow:auto"><table style="min-width:640px"><thead><tr id="xth"></tr></thead><tbody id="xtb"></tbody></table></div>
 <h3 class="ah">趨勢</h3>
 <div class="bar"><select id="aM"></select> <select id="aK"></select><span class="sm">個人與王國兩張圖共用右邊的指標</span></div>
 <div class="ctitle" id="act1"></div><div id="achart" class="chart"></div>
@@ -90,7 +90,7 @@ details{margin:6px 0}details table{min-width:0;width:auto;margin-top:6px}details
 <div class="wrap"><table style="min-width:420px"><thead><tr id="sth"></tr></thead><tbody id="stb"></tbody></table></div>
 </div>
 
-<dialog id="dlg"><form id="f" method="dialog"><b id="dt">編輯成員（賽季 K27）</b><div id="fields" class="two"></div><div id="err"></div><button type="button" id="cancel">取消</button> <button type="submit" class="pri">儲存</button></form></dialog>
+<dialog id="dlg"><form id="f" method="dialog"><b id="dt"></b><div id="fields" class="two"></div><div id="err"></div><button type="button" id="cancel">取消</button> <button type="submit" class="pri">儲存</button></form></dialog>
 
 <dialog id="tdlg"><b>目標功勳設定（<span id="tseason"></span>）</b>
 <div class="sm">依「前置戰力」判斷級距，目標功勳＝前置戰力 × 倍率(%) ÷ 除數。例：1 億以上＝前置戰力 × 40% ÷ 8。下限填 0 代表其餘所有人。</div>
@@ -205,8 +205,8 @@ const BASE=[
  {k:'bk',t:()=>'備註',num:0,get:r=>{const z=infOf(r),role=z.role!=null?z.role:r.role;return TAGW.test(role||'')&&role!=='小號'?role:'—'}},
  {k:'small',t:()=>'其它備註（小號、黑名單）',num:0,get:r=>{const z=infOf(r),role=z.role!=null?z.role:r.role,n2=z.note2!=null?z.note2:r.note2;const tag=TAGW.test(role||'')?role:'';return [tag&&!String(n2||'').includes(tag)?tag:'',n2].filter(x=>x!=null&&x!=='').join('｜')||'—'}},
  {k:'memberinfo',t:()=>'王國職位及備註（小號、本號）',num:0,get:r=>{const z=infOf(r),role=z.role!=null?z.role:r.role,note=z.note!=null?z.note:r.note,note2=z.note2!=null?z.note2:r.note2;return [role,note2!=null&&note2!==''?'小號：'+note2:'',note!=null&&note!==''?'本號：'+note:''].filter(x=>x!=null&&x!=='').join('｜')||'—'}}, 
- {k:'power',t:()=>view===meta.cur?'戰力（'+meta.powerDate+'）':'戰力（'+view+' 賽季'+(fmtD(dailyDate('p'))?' '+fmtD(dailyDate('p')):'')+'）',num:1,get:r=>seasonPK(r).p},
- {k:'kp',t:()=>view===meta.cur?'總擊殺積分（'+(meta.kpDate||meta.powerDate||'')+'）':'總擊殺積分（'+view+' 賽季'+(fmtD(dailyDate('kp'))?' '+fmtD(dailyDate('kp')):'')+'）',num:1,get:r=>seasonPK(r).k},
+ {k:'power',t:()=>view===meta.cur?'戰力（'+meta.powerDate+'）':'戰力'+(fmtD(dailyDate('p'))?'（'+fmtD(dailyDate('p'))+'）':''),num:1,get:r=>seasonPK(r).p},
+ {k:'kp',t:()=>view===meta.cur?'總擊殺積分（'+(meta.kpDate||meta.powerDate||'')+'）':'總擊殺積分'+(fmtD(dailyDate('kp'))?'（'+fmtD(dailyDate('kp'))+'）':''),num:1,get:r=>seasonPK(r).k},
  {k:'t4',t:()=>'T4 擊殺',num:1,get:r=>r.t4},
  {k:'t5',t:()=>'T5 擊殺',num:1,get:r=>r.t5},
  {k:'dead',t:()=>'陣亡',num:1,get:r=>r.dead},
@@ -327,11 +327,11 @@ function OVCOLS(){const a=curPair(),out=[],pd=PAIRDET(),pc=PAIRCOLS(),map={};BAS
     out.push({k:'mfin',t:()=>view+' 賽季結束 功勳'+dTag(S().meritDate),num:1,get:r=>D(r)[2]});
     out.push(map.endkp);
     out.push(map.target,{k:'status1',t:()=>'是否達成',num:0,get:r=>status(r)[0].replace('預警：','關8結束：'),cls:r=>'s-'+status(r)[1]});
-    out.push(map.bk);return out}
+    return out}
   [a,a+1].forEach((n,i)=>{out.push({k:'oj_'+n,t:()=>'第'+n+'季參與',num:0,get:r=>JN(r,n),cls:()=>'c'});out.push(pd[i*2]);out.push(pd[i*2+1])});
   pc.forEach(c=>out.push(c));
   out.push({k:'ptarget',t:()=>'積分標準（K'+a+'+'+(a+1)+' 目標功勳）',num:1,get:r=>pairTarget(r,a)},{k:'pstatus',t:()=>'是否達成',num:0,get:r=>pairStatus(r,a)[0],cls:r=>'s-'+pairStatus(r,a)[1]});
-  out.push(map.bk);return out}
+  return out}
 function getCols(){const map={};BASE.forEach(c=>map[c.k]=c);const out=[];
   VIEWS[vw].keys.forEach(k=>{if(k==='@seasons')SEAS().forEach(c=>out.push(c));else if(k==='@pair')PAIRCOLS().forEach(c=>out.push(c));else if(k==='@ov')OVCOLS().forEach(c=>out.push(c));else if(k==='@pd2')PAIRDET().filter(c=>c.k.startsWith('pd2_')).forEach(c=>out.push(c));else if(k==='@pairdet')PAIRDET().forEach(c=>out.push(c));else if(map[k])out.push(map[k])});return out}
 function kcData(){const ks=Object.keys(meta.seasons).sort((a,b)=>(sn(a)||0)-(sn(b)||0)),cm=cntMode;cntMode='season';
@@ -398,7 +398,7 @@ function render(){aliasCache=null;calcRank();
     const sd1=meta.seasons[pairView(a)]||{};mk('基本資料',6);mk('戰力／擊殺積分',2);mk(ovMode==='single'?'第'+(sn(view)||'')+'季 KvK（單賽季）':'第'+a+'季 KvK ＋ 第'+(a+1)+'季 KvK（每兩季一組）',n-8);if(canEdit)mk('',1)}}
   const th=$('th');th.textContent='';th.closest('table').classList.toggle('cmp',!!VIEWS[vw].stick);
   th.closest('table').classList.toggle('ov',vw==='all');
-  const SH=t=>vw!=='all'?t:t.replace('排名（依戰力）','排名').replace('執政官 ID','ID').replace('遊戲名稱','名稱').replace('王國職位及備註（本號、小號、黑名單）','職位／備註').replace(/^戰力（(.*)）$/,'戰力 $1').replace(/^總擊殺積分（(.*)）$/,'擊殺積分 $1').replace(/^第(\d+)季參與$/,'K$1 參與').replace('KvK參與次數（累計）','KvK 次數').replace('前置戰力','前置').replace('賽季功勳','功勳').replace(/^K(\d+)\+(\d+) 平均戰力$/,'$1+$2 均戰力').replace(/^K(\d+)\+(\d+) 功勳總和$/,'$1+$2 功勳和').replace('目標功勳（積分標準）','積分標準');
+  const SH=t=>vw!=='all'?t:t.replace('排名（依戰力）','排名').replace('執政官 ID','ID').replace('遊戲名稱','名稱').replace('王國職位及備註（本號、小號、黑名單）','職位／備註').replace(/^戰力（(.*)）$/,'戰力 $1').replace(/^總擊殺積分（(.*)）$/,'擊殺積分 $1').replace(/^第(\d+)季參與$/,'K$1 參與').replace('KvK參與次數（累計）','KvK 次數').replace('賽季功勳','功勳').replace(/^K(\d+)\+(\d+) 平均戰力$/,'$1+$2 均戰力').replace(/^K(\d+)\+(\d+) 功勳總和$/,'$1+$2 功勳和').replace('目標功勳（積分標準）','積分標準');
   COLS.forEach(c=>{const e=document.createElement('th');e.textContent=SH(c.t())+(sk===c.k?(sd>0?' ▲':' ▼'):'');if(c.num)e.className='n';if(c.k==='name'&&VIEWS[vw].stick)e.classList.add('stk');e.onclick=()=>{sd=sk===c.k?-sd:(c.num?-1:1);sk=c.k;render()};th.appendChild(e)});
   if(canEdit){const e=document.createElement('th');e.textContent='操作';e.style.cursor='default';th.appendChild(e)}
   const tb=$('tb');tb.textContent='';
@@ -441,7 +441,7 @@ $('pairsel').onchange=()=>{pairSel=Number($('pairsel').value);if(vw==='all'){con
 $('vw').onchange=()=>{vw=$('vw').value;sk=VIEWS[vw].sort;sd=-1;render()};
 
 /* ---- member form ---- */
-const FF=[['name','遊戲名稱',0],['id','執政官 ID',1],['power','戰力',1],['kp','擊殺積分',1],['m2526','K27+28 功勳總和（自動計算）',1],['avg','K27+28 平均戰力（自動計算）',1],['imm','移民賽季（如 K28，沒有就留空）',0],['role','王國職位',0],['note','備註（本號）',0],['note2','備註（小號）',0],['fort25','25堡（V/X）',0],['join','KvK 參與次數',0],['pre','前置戰力',1],['prekp','前置擊殺積分',1],['warn','關8戰鬥結束 功勳',1],['final','賽季結束 功勳',1],['endp','賽季結束戰力',1],['endkp','結束擊殺積分',1],['dead','陣亡',1],['hac','歷史最高功勳',1]];
+const FF=[['name','遊戲名稱',0],['id','執政官 ID',1],['power','戰力',1],['kp','擊殺積分',1],['m2526','K27+28 功勳總和（自動計算）',1],['avg','K27+28 平均戰力（自動計算）',1],['imm','移民賽季（如 K28，沒有就留空）',0],['role','王國職位',0],['note','備註（本號）',0],['note2','備註（小號、黑名單、退坑及其他）',0],['fort25','25堡（V/X）',0],['join','KvK 參與次數',0],['pre','前置戰力',1],['prekp','前置擊殺積分',1],['warn','關8戰鬥結束 功勳',1],['final','賽季結束 功勳',1],['endp','賽季結束戰力',1],['endkp','結束擊殺積分',1],['dead','陣亡',1],['hac','歷史最高功勳',1]];
 const SK={pre:0,warn:1,final:2,endp:6,prekp:11,endkp:7};let fInit=null;
 function openForm(r){editing=r;$('dt').textContent=(r?'編輯成員':'新增成員')+'（賽季 '+view+'）';$('err').textContent='';const f=$('fields');f.textContent='';
   FF.forEach(([k,t])=>{const l=document.createElement('label');l.className='f';l.textContent=t;const i=document.createElement('input');i.name=k;
@@ -573,7 +573,7 @@ function importReview(recs){
   const byId=new Map(rows.map(r=>[r.id,r])),seen=new Set(),upd=[];let neu=[];
   recs.forEach(c=>{if(seen.has(c.id))return;seen.add(c.id);const m=byId.get(c.id);if(m)upd.push({m,c});else neu.push(c)});
   const missing=rows.filter(r=>!seen.has(r.id)),fix=[];
-  missing.slice().forEach(m=>{const hit=neu.filter(c=>nname(c.name)===nname(m.name));if(hit.length===1){fix.push({m,c:hit[0],on:true});neu=neu.filter(c=>c!==hit[0])}});
+  missing.slice().forEach(m=>{const hit=neu.filter(c=>nname(c.name)===nname(m.name));if(hit.length===1){fix.push({m,c:hit[0],on:false});neu=neu.filter(c=>c!==hit[0])}});
   const fixed=new Set(fix.map(x=>x.m));
   const times=recs.map(c=>new Date(c.snap)).filter(d=>!isNaN(d));
   const snap=times.length?new Date(Math.max(...times)):null,date=snap?ymd(snap):ymd(new Date());
@@ -590,7 +590,7 @@ function importReview(recs){
     const di=document.createElement('input');di.type='date';di.id='idate';di.value=snd.length?iso:'';dw.appendChild(di);
     const dn=document.createElement('div');dn.className='sm';dn.style.marginTop='6px';dn.textContent=snd.length?'日期取自檔案內容或檔名。如果這份資料實際統計的日子比較早、不是這個日期，請在這裡改成統計當天，才不會讓看的人誤會。':'⚠ 這份檔案和檔名都沒有日期，請填資料實際統計的日期（不要填上傳日），否則無法匯入。';dw.appendChild(dn)}
   const pu=add('div','');pu.style.cssText='margin:8px 0;padding:10px;border:1px solid var(--line);border-radius:8px';
-  pu.append('這份資料的用途：');const psel=document.createElement('select');psel.id='ipur';[['now','日常現況（目前戰力，不屬於任何賽季）'],['pre','賽季前置（賽季開始前統計）'],['end','賽季結束（賽季結束時統計）']].forEach(([v,t])=>{const q=document.createElement('option');q.value=v;q.textContent=t;psel.appendChild(q)});pu.appendChild(psel);
+  pu.append('這份資料的用途：');const psel=document.createElement('select');psel.id='ipur';[['now','日常現況（目前戰力，不屬於任何賽季）'],['pre','賽季前置（賽季開始前統計）'],['end','賽季結束（賽季結束時統計）'],['none','不更新戰力（只處理下面的擊殺積分／功勳）']].forEach(([v,t])=>{const q=document.createElement('option');q.value=v;q.textContent=t;psel.appendChild(q)});pu.appendChild(psel);
   pu.append('　賽季：');const ssel=document.createElement('select');ssel.id='iseas';Object.keys(meta.seasons).sort((a,b)=>(sn(b)||0)-(sn(a)||0)).forEach(k=>{const q=document.createElement('option');q.value=q.textContent=k;ssel.appendChild(q)});ssel.value=view;pu.appendChild(ssel);
   const pnote=document.createElement('div');pnote.className='sm';pnote.id='ipn';pnote.style.marginTop='6px';pu.appendChild(pnote);
   const o=add('div','');o.style.cssText='margin:8px 0';
@@ -614,11 +614,11 @@ function importReview(recs){
   const G=guess();
   let drawChg=()=>{};
   const upP=()=>{const p=psel.value,k=ssel.value,n=upd.length;const on=p==='now';
-    $('ipre').checked=p==='pre';$('iend').checked=p==='end';$('ionly').checked=p!=='now'||stale;
+    $('ipre').checked=p==='pre';$('iend').checked=p==='end';$('ionly').checked=p!=='now'||stale;if($('isnap'))$('isnap').checked=p!=='none';
     {const old=ksel.value;ksel.textContent='';[['cur','目前總擊殺積分'],['pre',k+' 前置擊殺積分'],['end',k+' 結束擊殺積分'],['none','不更新擊殺積分']].forEach(([v,t])=>{const q=document.createElement('option');q.value=v;q.textContent=t;ksel.appendChild(q)});
       ksel.value=(psel.dataset.last===p&&old)?old:(p==='pre'?'pre':p==='end'?'end':(stale?'none':'cur'));psel.dataset.last=p}
     $('iac').value=p==='pre'?'none':p==='end'?'final':(recs.some(c=>c.ac!=null)?'final':'none');
-    pnote.textContent=(p==='now'?'將更新目前戰力與擊殺（'+n+' 人）；快照標記為「現況」，不會被當成任何賽季的數據。':p==='pre'?'將寫入 '+k+' 的前置戰力（'+n+' 人）；快照標記為「'+k+' 前置」。':'將寫入 '+k+' 的結束戰力與擊殺（'+n+' 人），功勳存為最終功勳；快照標記為「'+k+' 結束」。')+(p==='now'?'':'　功勳預設：'+(p==='pre'?'不更新':'賽季功勳'))+'　猜測依據：'+G.why+'（請確認）';drawChg()};
+    pnote.textContent=p==='none'?'不更新戰力：不會動目前戰力、前置戰力、結束戰力，也不更新名稱／聯盟。只會處理下面選的擊殺積分和功勳。':(p==='now'?'將更新目前戰力與擊殺（'+n+' 人）；快照標記為「現況」，不會被當成任何賽季的數據。':p==='pre'?'將寫入 '+k+' 的前置戰力（'+n+' 人）；快照標記為「'+k+' 前置」。':'將寫入 '+k+' 的結束戰力與擊殺（'+n+' 人），功勳存為最終功勳；快照標記為「'+k+' 結束」。')+(p==='now'?'':'　功勳預設：'+(p==='pre'?'不更新':'賽季功勳'))+'　猜測依據：'+G.why+'（請確認）';drawChg()};
   pnote.parentNode.insertBefore($('ionly').parentNode,pnote.nextSibling);
   psel.value=G.p;ssel.value=meta.seasons[G.s]?G.s:view;psel.onchange=ssel.onchange=upP;ksel.onchange=()=>drawChg();$('iac').onchange=null;upP();
   const chg=document.createElement('div');b.appendChild(chg);
@@ -626,7 +626,7 @@ function importReview(recs){
     const km=ksel.value,base=m=>{const d=sd[m.id]||[];const pp=p==='pre'?d[0]:p==='end'?d[6]:m.power;return {p:pp,k:km==='pre'?d[11]:km==='end'?d[7]:m.kp}};
     const lab=p==='pre'?k+' 前置':p==='end'?k+' 結束':'目前',kl=km==='pre'?k+' 前置':km==='end'?k+' 結束':'目前';
     const rowsC=upd.map(x=>{const bs=base(x.m);return {m:x.m,c:x.c,bp:bs.p,bk:bs.k,dp:x.c.power!=null?x.c.power-(bs.p||0):0,dk:x.c.kp!=null?x.c.kp-(bs.k||0):0}});
-    const cp_=rowsC.filter(x=>x.c.power!=null&&x.bp!==x.c.power),ck_=rowsC.filter(x=>x.c.kp>0&&x.bk!==x.c.kp),zk=rowsC.filter(x=>x.c.kp===0).length;
+    const cp_=p==='none'?[]:rowsC.filter(x=>x.c.power!=null&&x.bp!==x.c.power),ck_=rowsC.filter(x=>x.c.kp>0&&x.bk!==x.c.kp),zk=rowsC.filter(x=>x.c.kp===0).length;
     const h=document.createElement('h4');h.textContent='更新 '+upd.length+' 人（和「'+lab+'」比：戰力有變動 '+cp_.length+' 人；擊殺積分'+(km==='none'?'不更新':'和「'+kl+'」比有變動 '+ck_.length+' 人')+'）';chg.appendChild(h);if(zk){const w=document.createElement('div');w.className='warnbox';w.textContent='⚠ 這份資料有 '+zk+' 人的擊殺積分是 0（遊戲匯出常見的缺值）。0 會被當成沒資料，不會覆蓋原本的擊殺積分。';chg.appendChild(w)}
     const sgn=v=>(v>0?'+':'')+v.toLocaleString('en-US');
     const tbl=(title,list,key)=>{if(!list.length)return;const t=document.createElement('table');const hh=t.insertRow();['成員','原戰力','新戰力','變化','原擊殺積分','新擊殺積分','變化'].forEach(x=>{const c=document.createElement('th');c.textContent=x;hh.appendChild(c)});
@@ -638,7 +638,7 @@ function importReview(recs){
     tbl('戰力變動最大',cp_,'dp');tbl('擊殺積分變動最大',ck_,'dk')};
   drawChg();
   if(fix.length){add('h4','名冊 ID 疑似打錯（名字相同、ID 不同）');
-    fix.forEach(x=>{const l=document.createElement('label');l.className='ck';const c=document.createElement('input');c.type='checkbox';c.checked=true;c.onchange=()=>{x.on=c.checked};l.append(c,' '+x.m.name+'：名冊 '+x.m.id+' → CSV '+x.c.id);b.appendChild(l)})}
+    fix.forEach(x=>{const l=document.createElement('label');l.className='ck';const c=document.createElement('input');c.type='checkbox';c.checked=false;c.onchange=()=>{x.on=c.checked};l.append(c,' '+x.m.name+'：名冊 '+x.m.id+' → CSV '+x.c.id);b.appendChild(l)})}
   if(imp.neu.length){add('h4','CSV 有、名冊沒有的 '+imp.neu.length+' 人（勾選才會新增）');
     imp.neu.forEach(x=>{const l=document.createElement('label');l.className='ck';const c=document.createElement('input');c.type='checkbox';c.onchange=()=>{x.on=c.checked};l.append(c,' '+x.c.name+'　'+(x.c.ally||'無聯盟')+'　戰力 '+fmt(x.c.power)+'　ID '+x.c.id);b.appendChild(l)})}
   const miss=missing.filter(m=>!fixed.has(m));
